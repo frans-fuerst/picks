@@ -4,12 +4,14 @@ version = "1.0.0"
 description = "image viewer for my own needs"
 authors = [{name = "Frans Fürst", email = "frans.fuerst+gitlab@protonmail.com"}]
 readme = "README.md"
-requires-python = ">=3.12,<4"
+# requires-python = ">=3.12,<4"
+requires-python = ">=3.13,<3.14"
 dependencies = [
-    #"pyyaml>=6.0.2",
-    #"rich>=14.1.0",
     "exifread>=3.5.1",
-    "pyqt5>=5.15.11",
+    "pyqt6>=6.11.0",
+    "Pillow>=10.0",
+    "requests>=2.31",
+    "numpy>=1.26",
 ]
 
 [project.scripts]
